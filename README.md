@@ -1,6 +1,6 @@
-# 말씀극장 — 민수기 26장 (그림·낭독)
+# 말씀극장 — 민수기 26~27장 (그림·낭독)
 
-말씀극장 성경 앱의 **민수기 26장(65절)** 그림과 낭독 파일만 모아 둔 저장소입니다.
+말씀극장 성경 앱의 **민수기 26장(65절)·27장(23절)** 그림과 낭독 파일만 모아 둔 저장소입니다.
 민수기 1~25장과 레위기 1~27장은 `bmhee6005-oss/bible-theater-leviticus` 저장소에,
 앱 본체와 창세기 1~50장·시편 23편은 `bmhee6005-oss/bible-theater` 저장소에,
 출애굽기 1~40장은 `bmhee6005-oss/bible-theater-exodus` 저장소에 있습니다.
@@ -10,23 +10,24 @@
 ```
 bible-theater-numbers/
 ├── adult/
-│   ├── images/   ← 어른용 그림 num26_v1.jpg ~ num26_v65.jpg (65장)
-│   └── audio/    ← 어른용 낭독 num26_v1.mp3 ~ num26_v65.mp3 (65편)
+│   ├── images/   ← 어른용 그림 num26_v1.jpg ~ num26_v65.jpg (65장), num27_v1.jpg ~ num27_v23.jpg (23장)
+│   └── audio/    ← 어른용 낭독 num26_v1.mp3 ~ num26_v65.mp3 (65편), num27_v1.mp3 ~ num27_v23.mp3 (23편)
 ├── kids/
-│   ├── images/   ← 어린이용 그림 num26_v1.jpg ~ num26_v65.jpg (65장)
-│   └── audio/    ← 어린이용 낭독 num26_v1.mp3 ~ num26_v65.mp3 (65편)
+│   ├── images/   ← 어린이용 그림 num26_v1.jpg ~ num26_v65.jpg (65장), num27_v1.jpg ~ num27_v23.jpg (23장)
+│   └── audio/    ← 어린이용 낭독 num26_v1.mp3 ~ num26_v65.mp3 (65편), num27_v1.mp3 ~ num27_v23.mp3 (23편)
 ├── .nojekyll     ← GitHub Pages가 파일을 그대로 내보내도록 하는 빈 파일 (지우지 마세요)
 └── README.md     ← 이 안내문
 ```
 
-- 파일 이름 규칙: `num26_v(절 번호).jpg` / `.mp3`
-  예) `num26_v1.jpg` = 민수기 26장 1절 그림, `num26_v65.jpg` = 민수기 26장 65절 그림
-- 민수기 26장 65절 × 4종(어른용 그림·낭독, 어린이용 그림·낭독) = **260개 파일**
-  - 어른용 그림 65장 · 낭독 65편
-  - 어린이용 그림 65장 · 낭독 65편
+- 파일 이름 규칙: `num26_v(절 번호).jpg` / `.mp3`, `num27_v(절 번호).jpg` / `.mp3`
+  예) `num26_v1.jpg` = 민수기 26장 1절 그림, `num27_v23.jpg` = 민수기 27장 23절 그림
+- 민수기 26장 65절 + 27장 23절 = **88절** × 4종(어른용 그림·낭독, 어린이용 그림·낭독) = **352개 파일**
+  - 26장: 어른용 그림 65장 · 낭독 65편, 어린이용 그림 65장 · 낭독 65편
+  - 27장: 어른용 그림 23장 · 낭독 23편, 어린이용 그림 23장 · 낭독 23편
 - 그림: 941×1672 JPEG (quality 72, optimize, progressive) · 낭독: MP3 64kbps 모노 24kHz
   - 어른용 낭독 `ko-KR-HyunsuMultilingualNeural` (-6%), 어린이용 `ko-KR-SunHiNeural` (-6%, +2Hz)
-- 전체 용량: 약 **37.8MB** (37,762,273바이트 — 그림 26.4MB + 낭독 11.3MB)
+- 전체 용량: 약 **51.3MB** (51,287,000바이트 — 그림 35.0MB + 낭독 16.3MB)
+  - 26장 약 37.8MB (그림 26.4MB + 낭독 11.3MB), 27장 약 13.5MB (그림 8.6MB + 낭독 5.0MB)
 
 ## 인터넷 주소
 
@@ -37,14 +38,16 @@ https://bmhee6005-oss.github.io/bible-theater-numbers/adult/images/num26_v1.jpg
 https://bmhee6005-oss.github.io/bible-theater-numbers/adult/audio/num26_v1.mp3
 https://bmhee6005-oss.github.io/bible-theater-numbers/kids/images/num26_v1.jpg
 https://bmhee6005-oss.github.io/bible-theater-numbers/kids/audio/num26_v1.mp3
-https://bmhee6005-oss.github.io/bible-theater-numbers/adult/images/num26_v65.jpg
-https://bmhee6005-oss.github.io/bible-theater-numbers/adult/audio/num26_v65.mp3
-https://bmhee6005-oss.github.io/bible-theater-numbers/kids/images/num26_v65.jpg
-https://bmhee6005-oss.github.io/bible-theater-numbers/kids/audio/num26_v65.mp3
+https://bmhee6005-oss.github.io/bible-theater-numbers/adult/images/num27_v1.jpg
+https://bmhee6005-oss.github.io/bible-theater-numbers/adult/audio/num27_v1.mp3
+https://bmhee6005-oss.github.io/bible-theater-numbers/kids/images/num27_v1.jpg
+https://bmhee6005-oss.github.io/bible-theater-numbers/kids/audio/num27_v1.mp3
+https://bmhee6005-oss.github.io/bible-theater-numbers/adult/images/num27_v23.jpg
+https://bmhee6005-oss.github.io/bible-theater-numbers/kids/audio/num27_v23.mp3
 ```
 
 앱(`bible-theater`)의 어른용·어린이용 `index.html` 은 `NUMBERS2_MEDIA` 상수로 이 저장소를 불러옵니다.
-민수기 26장부터 이 저장소를 쓰며, 민수기 1~25장은 지금처럼 `NUMBERS_MEDIA`
+민수기 26~27장은 이 저장소를 쓰며, 민수기 1~25장은 지금처럼 `NUMBERS_MEDIA`
 (`bible-theater-leviticus`)에서 불러옵니다.
 
 - 성경전서 개역한글판 · 재단법인 대한성서공회 (저작권 만료, 퍼블릭 도메인)
