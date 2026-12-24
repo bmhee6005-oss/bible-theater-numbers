@@ -1,6 +1,6 @@
-# 말씀극장 — 민수기 26~34장 (그림·낭독)
+# 말씀극장 — 민수기 26~35장 (그림·낭독)
 
-말씀극장 성경 앱의 **민수기 26장(65절)·27장(23절)·28장(31절)·29장(40절)·30장(16절)·31장(54절)·32장(42절)·33장(56절)·34장(29절)** 그림과 낭독 파일만 모아 둔 저장소입니다.
+말씀극장 성경 앱의 **민수기 26장(65절)·27장(23절)·28장(31절)·29장(40절)·30장(16절)·31장(54절)·32장(42절)·33장(56절)·34장(29절)·35장(34절)** 그림과 낭독 파일만 모아 둔 저장소입니다.
 민수기 1~25장과 레위기 1~27장은 `bmhee6005-oss/bible-theater-leviticus` 저장소에,
 앱 본체와 창세기 1~50장·시편 23편은 `bmhee6005-oss/bible-theater` 저장소에,
 출애굽기 1~40장은 `bmhee6005-oss/bible-theater-exodus` 저장소에 있습니다.
@@ -10,18 +10,18 @@
 ```
 bible-theater-numbers/
 ├── adult/
-│   ├── images/   ← 어른용 그림 num26_v1.jpg ~ num26_v65.jpg (65장), num27_v1.jpg ~ num27_v23.jpg (23장), num28_v1.jpg ~ num28_v31.jpg (31장), num29_v1.jpg ~ num29_v40.jpg (40장), num30_v1.jpg ~ num30_v16.jpg (16장), num31_v1.jpg ~ num31_v54.jpg (54장), num32_v1.jpg ~ num32_v42.jpg (42장), num33_v1.jpg ~ num33_v56.jpg (56장), num34_v1.jpg ~ num34_v29.jpg (29장)
-│   └── audio/    ← 어른용 낭독 num26_v1.mp3 ~ num26_v65.mp3 (65편), num27_v1.mp3 ~ num27_v23.mp3 (23편), num28_v1.mp3 ~ num28_v31.mp3 (31편), num29_v1.mp3 ~ num29_v40.mp3 (40편), num30_v1.mp3 ~ num30_v16.mp3 (16편), num31_v1.mp3 ~ num31_v54.mp3 (54편), num32_v1.mp3 ~ num32_v42.mp3 (42편), num33_v1.mp3 ~ num33_v56.mp3 (56편), num34_v1.mp3 ~ num34_v29.mp3 (29편)
+│   ├── images/   ← 어른용 그림 num26_v1.jpg ~ num26_v65.jpg (65장), num27_v1.jpg ~ num27_v23.jpg (23장), num28_v1.jpg ~ num28_v31.jpg (31장), num29_v1.jpg ~ num29_v40.jpg (40장), num30_v1.jpg ~ num30_v16.jpg (16장), num31_v1.jpg ~ num31_v54.jpg (54장), num32_v1.jpg ~ num32_v42.jpg (42장), num33_v1.jpg ~ num33_v56.jpg (56장), num34_v1.jpg ~ num34_v29.jpg (29장), num35_v1.jpg ~ num35_v34.jpg (34장)
+│   └── audio/    ← 어른용 낭독 num26_v1.mp3 ~ num26_v65.mp3 (65편), num27_v1.mp3 ~ num27_v23.mp3 (23편), num28_v1.mp3 ~ num28_v31.mp3 (31편), num29_v1.mp3 ~ num29_v40.mp3 (40편), num30_v1.mp3 ~ num30_v16.mp3 (16편), num31_v1.mp3 ~ num31_v54.mp3 (54편), num32_v1.mp3 ~ num32_v42.mp3 (42편), num33_v1.mp3 ~ num33_v56.mp3 (56편), num34_v1.mp3 ~ num34_v29.mp3 (29편), num35_v1.mp3 ~ num35_v34.mp3 (34편)
 ├── kids/
-│   ├── images/   ← 어린이용 그림 num26_v1.jpg ~ num26_v65.jpg (65장), num27_v1.jpg ~ num27_v23.jpg (23장), num28_v1.jpg ~ num28_v31.jpg (31장), num29_v1.jpg ~ num29_v40.jpg (40장), num30_v1.jpg ~ num30_v16.jpg (16장), num31_v1.jpg ~ num31_v54.jpg (54장), num32_v1.jpg ~ num32_v42.jpg (42장), num33_v1.jpg ~ num33_v56.jpg (56장), num34_v1.jpg ~ num34_v29.jpg (29장)
-│   └── audio/    ← 어린이용 낭독 num26_v1.mp3 ~ num26_v65.mp3 (65편), num27_v1.mp3 ~ num27_v23.mp3 (23편), num28_v1.mp3 ~ num28_v31.mp3 (31편), num29_v1.mp3 ~ num29_v40.mp3 (40편), num30_v1.mp3 ~ num30_v16.mp3 (16편), num31_v1.mp3 ~ num31_v54.mp3 (54편), num32_v1.mp3 ~ num32_v42.mp3 (42편), num33_v1.mp3 ~ num33_v56.mp3 (56편), num34_v1.mp3 ~ num34_v29.mp3 (29편)
+│   ├── images/   ← 어린이용 그림 num26_v1.jpg ~ num26_v65.jpg (65장), num27_v1.jpg ~ num27_v23.jpg (23장), num28_v1.jpg ~ num28_v31.jpg (31장), num29_v1.jpg ~ num29_v40.jpg (40장), num30_v1.jpg ~ num30_v16.jpg (16장), num31_v1.jpg ~ num31_v54.jpg (54장), num32_v1.jpg ~ num32_v42.jpg (42장), num33_v1.jpg ~ num33_v56.jpg (56장), num34_v1.jpg ~ num34_v29.jpg (29장), num35_v1.jpg ~ num35_v34.jpg (34장)
+│   └── audio/    ← 어린이용 낭독 num26_v1.mp3 ~ num26_v65.mp3 (65편), num27_v1.mp3 ~ num27_v23.mp3 (23편), num28_v1.mp3 ~ num28_v31.mp3 (31편), num29_v1.mp3 ~ num29_v40.mp3 (40편), num30_v1.mp3 ~ num30_v16.mp3 (16편), num31_v1.mp3 ~ num31_v54.mp3 (54편), num32_v1.mp3 ~ num32_v42.mp3 (42편), num33_v1.mp3 ~ num33_v56.mp3 (56편), num34_v1.mp3 ~ num34_v29.mp3 (29편), num35_v1.mp3 ~ num35_v34.mp3 (34편)
 ├── .nojekyll     ← GitHub Pages가 파일을 그대로 내보내도록 하는 빈 파일 (지우지 마세요)
 └── README.md     ← 이 안내문
 ```
 
-- 파일 이름 규칙: `num26_v(절 번호).jpg` / `.mp3`, `num27_v(절 번호).jpg` / `.mp3`, `num28_v(절 번호).jpg` / `.mp3`, `num29_v(절 번호).jpg` / `.mp3`, `num30_v(절 번호).jpg` / `.mp3`, `num31_v(절 번호).jpg` / `.mp3`, `num32_v(절 번호).jpg` / `.mp3`, `num33_v(절 번호).jpg` / `.mp3`, `num34_v(절 번호).jpg` / `.mp3`
-  예) `num26_v1.jpg` = 민수기 26장 1절 그림, `num27_v23.jpg` = 민수기 27장 23절 그림, `num28_v31.jpg` = 민수기 28장 31절 그림, `num29_v40.jpg` = 민수기 29장 40절 그림, `num30_v16.jpg` = 민수기 30장 16절 그림, `num31_v54.jpg` = 민수기 31장 54절 그림, `num32_v42.jpg` = 민수기 32장 42절 그림, `num33_v56.jpg` = 민수기 33장 56절 그림, `num34_v29.jpg` = 민수기 34장 29절 그림
-- 민수기 26장 65절 + 27장 23절 + 28장 31절 + 29장 40절 + 30장 16절 + 31장 54절 + 32장 42절 + 33장 56절 + 34장 29절 = **356절** × 4종(어른용 그림·낭독, 어린이용 그림·낭독) = **1,424개 파일**
+- 파일 이름 규칙: `num26_v(절 번호).jpg` / `.mp3`, `num27_v(절 번호).jpg` / `.mp3`, `num28_v(절 번호).jpg` / `.mp3`, `num29_v(절 번호).jpg` / `.mp3`, `num30_v(절 번호).jpg` / `.mp3`, `num31_v(절 번호).jpg` / `.mp3`, `num32_v(절 번호).jpg` / `.mp3`, `num33_v(절 번호).jpg` / `.mp3`, `num34_v(절 번호).jpg` / `.mp3`, `num35_v(절 번호).jpg` / `.mp3`
+  예) `num26_v1.jpg` = 민수기 26장 1절 그림, `num27_v23.jpg` = 민수기 27장 23절 그림, `num28_v31.jpg` = 민수기 28장 31절 그림, `num29_v40.jpg` = 민수기 29장 40절 그림, `num30_v16.jpg` = 민수기 30장 16절 그림, `num31_v54.jpg` = 민수기 31장 54절 그림, `num32_v42.jpg` = 민수기 32장 42절 그림, `num33_v56.jpg` = 민수기 33장 56절 그림, `num34_v29.jpg` = 민수기 34장 29절 그림, `num35_v34.jpg` = 민수기 35장 34절 그림
+- 민수기 26장 65절 + 27장 23절 + 28장 31절 + 29장 40절 + 30장 16절 + 31장 54절 + 32장 42절 + 33장 56절 + 34장 29절 + 35장 34절 = **390절** × 4종(어른용 그림·낭독, 어린이용 그림·낭독) = **1,560개 파일**
   - 26장: 어른용 그림 65장 · 낭독 65편, 어린이용 그림 65장 · 낭독 65편
   - 27장: 어른용 그림 23장 · 낭독 23편, 어린이용 그림 23장 · 낭독 23편
   - 28장: 어른용 그림 31장 · 낭독 31편, 어린이용 그림 31장 · 낭독 31편
@@ -31,10 +31,11 @@ bible-theater-numbers/
   - 32장: 어른용 그림 42장 · 낭독 42편, 어린이용 그림 42장 · 낭독 42편
   - 33장: 어른용 그림 56장 · 낭독 56편, 어린이용 그림 56장 · 낭독 56편
   - 34장: 어른용 그림 29장 · 낭독 29편, 어린이용 그림 29장 · 낭독 29편
+  - 35장: 어른용 그림 34장 · 낭독 34편, 어린이용 그림 34장 · 낭독 34편
 - 그림: 941×1672 JPEG (quality 72, optimize, progressive) · 낭독: MP3 64kbps 모노 24kHz
   - 어른용 낭독 `ko-KR-HyunsuMultilingualNeural` (-6%), 어린이용 `ko-KR-SunHiNeural` (-6%, +2Hz)
-- 전체 용량: 약 **201.7MB** (201,713,485바이트 — 그림 144.4MB + 낭독 57.4MB)
-  - 26장 약 37.8MB (그림 26.4MB + 낭독 11.3MB), 27장 약 13.5MB (그림 8.6MB + 낭독 5.0MB), 28장 약 17.1MB (그림 11.6MB + 낭독 5.5MB), 29장 약 22.8MB (그림 16.0MB + 낭독 6.8MB), 30장 약 10.4MB (그림 6.8MB + 낭독 3.6MB), 31장 약 30.5MB (그림 22.4MB + 낭독 8.1MB), 32장 약 25.1MB (그림 17.5MB + 낭독 7.6MB), 33장 약 28.6MB (그림 22.8MB + 낭독 5.8MB), 34장 약 15.9MB (그림 12.2MB + 낭독 3.7MB)
+- 전체 용량: 약 **222.6MB** (222,649,254바이트 — 그림 159.2MB + 낭독 63.5MB)
+  - 26장 약 37.8MB (그림 26.4MB + 낭독 11.3MB), 27장 약 13.5MB (그림 8.6MB + 낭독 5.0MB), 28장 약 17.1MB (그림 11.6MB + 낭독 5.5MB), 29장 약 22.8MB (그림 16.0MB + 낭독 6.8MB), 30장 약 10.4MB (그림 6.8MB + 낭독 3.6MB), 31장 약 30.5MB (그림 22.4MB + 낭독 8.1MB), 32장 약 25.1MB (그림 17.5MB + 낭독 7.6MB), 33장 약 28.6MB (그림 22.8MB + 낭독 5.8MB), 34장 약 15.9MB (그림 12.2MB + 낭독 3.7MB), 35장 약 20.9MB (그림 14.8MB + 낭독 6.1MB)
 
 ## 인터넷 주소
 
@@ -93,10 +94,16 @@ https://bmhee6005-oss.github.io/bible-theater-numbers/kids/images/num34_v1.jpg
 https://bmhee6005-oss.github.io/bible-theater-numbers/kids/audio/num34_v1.mp3
 https://bmhee6005-oss.github.io/bible-theater-numbers/adult/images/num34_v29.jpg
 https://bmhee6005-oss.github.io/bible-theater-numbers/kids/audio/num34_v29.mp3
+https://bmhee6005-oss.github.io/bible-theater-numbers/adult/images/num35_v1.jpg
+https://bmhee6005-oss.github.io/bible-theater-numbers/adult/audio/num35_v1.mp3
+https://bmhee6005-oss.github.io/bible-theater-numbers/kids/images/num35_v1.jpg
+https://bmhee6005-oss.github.io/bible-theater-numbers/kids/audio/num35_v1.mp3
+https://bmhee6005-oss.github.io/bible-theater-numbers/adult/images/num35_v34.jpg
+https://bmhee6005-oss.github.io/bible-theater-numbers/kids/audio/num35_v34.mp3
 ```
 
 앱(`bible-theater`)의 어른용·어린이용 `index.html` 은 `NUMBERS2_MEDIA` 상수로 이 저장소를 불러옵니다.
-민수기 26~34장은 이 저장소를 쓰며, 민수기 1~25장은 지금처럼 `NUMBERS_MEDIA`
+민수기 26~35장은 이 저장소를 쓰며, 민수기 1~25장은 지금처럼 `NUMBERS_MEDIA`
 (`bible-theater-leviticus`)에서 불러옵니다.
 
 - 성경전서 개역한글판 · 재단법인 대한성서공회 (저작권 만료, 퍼블릭 도메인)
