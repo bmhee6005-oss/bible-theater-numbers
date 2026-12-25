@@ -1,8 +1,8 @@
-# 말씀극장 — 민수기 26~36장 · 신명기 1~6장 (그림·낭독 · 민수기 전권 완결)
+# 말씀극장 — 민수기 26~36장 · 신명기 1~7장 (그림·낭독 · 민수기 전권 완결)
 
 말씀극장 성경 앱의 **민수기 26장(65절)·27장(23절)·28장(31절)·29장(40절)·30장(16절)·31장(54절)·32장(42절)·33장(56절)·34장(29절)·35장(34절)·36장(13절)** 그림과 낭독 파일만 모아 둔 저장소입니다.
 36장까지 올라와 **민수기 전권(1~36장) 1,288절 완결**입니다 — 이 저장소는 그중 26~36장을 담고 있습니다.
-이어서 다음 책 **신명기 1장(46절)·2장(37절)·3장(29절)·4장(49절)·5장(33절)·6장(25절)** 그림과 낭독 파일도 같은 저장소에 올렸습니다 — 신명기의 첫 여섯 장입니다.
+이어서 다음 책 **신명기 1장(46절)·2장(37절)·3장(29절)·4장(49절)·5장(33절)·6장(25절)·7장(26절)** 그림과 낭독 파일도 같은 저장소에 올렸습니다 — 신명기의 첫 일곱 장입니다.
 민수기 1~25장과 레위기 1~27장은 `bmhee6005-oss/bible-theater-leviticus` 저장소에,
 앱 본체와 창세기 1~50장·시편 23편은 `bmhee6005-oss/bible-theater` 저장소에,
 출애굽기 1~40장은 `bmhee6005-oss/bible-theater-exodus` 저장소에 있습니다.
@@ -12,18 +12,18 @@
 ```
 bible-theater-numbers/
 ├── adult/
-│   ├── images/   ← 어른용 그림 num26_v1.jpg ~ num26_v65.jpg (65장), num27_v1.jpg ~ num27_v23.jpg (23장), num28_v1.jpg ~ num28_v31.jpg (31장), num29_v1.jpg ~ num29_v40.jpg (40장), num30_v1.jpg ~ num30_v16.jpg (16장), num31_v1.jpg ~ num31_v54.jpg (54장), num32_v1.jpg ~ num32_v42.jpg (42장), num33_v1.jpg ~ num33_v56.jpg (56장), num34_v1.jpg ~ num34_v29.jpg (29장), num35_v1.jpg ~ num35_v34.jpg (34장), num36_v1.jpg ~ num36_v13.jpg (13장), deut01_v1.jpg ~ deut01_v46.jpg (46장), deut02_v1.jpg ~ deut02_v37.jpg (37장), deut03_v1.jpg ~ deut03_v29.jpg (29장), deut04_v1.jpg ~ deut04_v49.jpg (49장), deut05_v1.jpg ~ deut05_v33.jpg (33장), deut06_v1.jpg ~ deut06_v25.jpg (25장)
-│   └── audio/    ← 어른용 낭독 num26_v1.mp3 ~ num26_v65.mp3 (65편), num27_v1.mp3 ~ num27_v23.mp3 (23편), num28_v1.mp3 ~ num28_v31.mp3 (31편), num29_v1.mp3 ~ num29_v40.mp3 (40편), num30_v1.mp3 ~ num30_v16.mp3 (16편), num31_v1.mp3 ~ num31_v54.mp3 (54편), num32_v1.mp3 ~ num32_v42.mp3 (42편), num33_v1.mp3 ~ num33_v56.mp3 (56편), num34_v1.mp3 ~ num34_v29.mp3 (29편), num35_v1.mp3 ~ num35_v34.mp3 (34편), num36_v1.mp3 ~ num36_v13.mp3 (13편), deut01_v1.mp3 ~ deut01_v46.mp3 (46편), deut02_v1.mp3 ~ deut02_v37.mp3 (37편), deut03_v1.mp3 ~ deut03_v29.mp3 (29편), deut04_v1.mp3 ~ deut04_v49.mp3 (49편), deut05_v1.mp3 ~ deut05_v33.mp3 (33편), deut06_v1.mp3 ~ deut06_v25.mp3 (25편)
+│   ├── images/   ← 어른용 그림 num26_v1.jpg ~ num26_v65.jpg (65장), num27_v1.jpg ~ num27_v23.jpg (23장), num28_v1.jpg ~ num28_v31.jpg (31장), num29_v1.jpg ~ num29_v40.jpg (40장), num30_v1.jpg ~ num30_v16.jpg (16장), num31_v1.jpg ~ num31_v54.jpg (54장), num32_v1.jpg ~ num32_v42.jpg (42장), num33_v1.jpg ~ num33_v56.jpg (56장), num34_v1.jpg ~ num34_v29.jpg (29장), num35_v1.jpg ~ num35_v34.jpg (34장), num36_v1.jpg ~ num36_v13.jpg (13장), deut01_v1.jpg ~ deut01_v46.jpg (46장), deut02_v1.jpg ~ deut02_v37.jpg (37장), deut03_v1.jpg ~ deut03_v29.jpg (29장), deut04_v1.jpg ~ deut04_v49.jpg (49장), deut05_v1.jpg ~ deut05_v33.jpg (33장), deut06_v1.jpg ~ deut06_v25.jpg (25장), deut07_v1.jpg ~ deut07_v26.jpg (26장)
+│   └── audio/    ← 어른용 낭독 num26_v1.mp3 ~ num26_v65.mp3 (65편), num27_v1.mp3 ~ num27_v23.mp3 (23편), num28_v1.mp3 ~ num28_v31.mp3 (31편), num29_v1.mp3 ~ num29_v40.mp3 (40편), num30_v1.mp3 ~ num30_v16.mp3 (16편), num31_v1.mp3 ~ num31_v54.mp3 (54편), num32_v1.mp3 ~ num32_v42.mp3 (42편), num33_v1.mp3 ~ num33_v56.mp3 (56편), num34_v1.mp3 ~ num34_v29.mp3 (29편), num35_v1.mp3 ~ num35_v34.mp3 (34편), num36_v1.mp3 ~ num36_v13.mp3 (13편), deut01_v1.mp3 ~ deut01_v46.mp3 (46편), deut02_v1.mp3 ~ deut02_v37.mp3 (37편), deut03_v1.mp3 ~ deut03_v29.mp3 (29편), deut04_v1.mp3 ~ deut04_v49.mp3 (49편), deut05_v1.mp3 ~ deut05_v33.mp3 (33편), deut06_v1.mp3 ~ deut06_v25.mp3 (25편), deut07_v1.mp3 ~ deut07_v26.mp3 (26편)
 ├── kids/
-│   ├── images/   ← 어린이용 그림 num26_v1.jpg ~ num26_v65.jpg (65장), num27_v1.jpg ~ num27_v23.jpg (23장), num28_v1.jpg ~ num28_v31.jpg (31장), num29_v1.jpg ~ num29_v40.jpg (40장), num30_v1.jpg ~ num30_v16.jpg (16장), num31_v1.jpg ~ num31_v54.jpg (54장), num32_v1.jpg ~ num32_v42.jpg (42장), num33_v1.jpg ~ num33_v56.jpg (56장), num34_v1.jpg ~ num34_v29.jpg (29장), num35_v1.jpg ~ num35_v34.jpg (34장), num36_v1.jpg ~ num36_v13.jpg (13장), deut01_v1.jpg ~ deut01_v46.jpg (46장), deut02_v1.jpg ~ deut02_v37.jpg (37장), deut03_v1.jpg ~ deut03_v29.jpg (29장), deut04_v1.jpg ~ deut04_v49.jpg (49장), deut05_v1.jpg ~ deut05_v33.jpg (33장), deut06_v1.jpg ~ deut06_v25.jpg (25장)
-│   └── audio/    ← 어린이용 낭독 num26_v1.mp3 ~ num26_v65.mp3 (65편), num27_v1.mp3 ~ num27_v23.mp3 (23편), num28_v1.mp3 ~ num28_v31.mp3 (31편), num29_v1.mp3 ~ num29_v40.mp3 (40편), num30_v1.mp3 ~ num30_v16.mp3 (16편), num31_v1.mp3 ~ num31_v54.mp3 (54편), num32_v1.mp3 ~ num32_v42.mp3 (42편), num33_v1.mp3 ~ num33_v56.mp3 (56편), num34_v1.mp3 ~ num34_v29.mp3 (29편), num35_v1.mp3 ~ num35_v34.mp3 (34편), num36_v1.mp3 ~ num36_v13.mp3 (13편), deut01_v1.mp3 ~ deut01_v46.mp3 (46편), deut02_v1.mp3 ~ deut02_v37.mp3 (37편), deut03_v1.mp3 ~ deut03_v29.mp3 (29편), deut04_v1.mp3 ~ deut04_v49.mp3 (49편), deut05_v1.mp3 ~ deut05_v33.mp3 (33편), deut06_v1.mp3 ~ deut06_v25.mp3 (25편)
+│   ├── images/   ← 어린이용 그림 num26_v1.jpg ~ num26_v65.jpg (65장), num27_v1.jpg ~ num27_v23.jpg (23장), num28_v1.jpg ~ num28_v31.jpg (31장), num29_v1.jpg ~ num29_v40.jpg (40장), num30_v1.jpg ~ num30_v16.jpg (16장), num31_v1.jpg ~ num31_v54.jpg (54장), num32_v1.jpg ~ num32_v42.jpg (42장), num33_v1.jpg ~ num33_v56.jpg (56장), num34_v1.jpg ~ num34_v29.jpg (29장), num35_v1.jpg ~ num35_v34.jpg (34장), num36_v1.jpg ~ num36_v13.jpg (13장), deut01_v1.jpg ~ deut01_v46.jpg (46장), deut02_v1.jpg ~ deut02_v37.jpg (37장), deut03_v1.jpg ~ deut03_v29.jpg (29장), deut04_v1.jpg ~ deut04_v49.jpg (49장), deut05_v1.jpg ~ deut05_v33.jpg (33장), deut06_v1.jpg ~ deut06_v25.jpg (25장), deut07_v1.jpg ~ deut07_v26.jpg (26장)
+│   └── audio/    ← 어린이용 낭독 num26_v1.mp3 ~ num26_v65.mp3 (65편), num27_v1.mp3 ~ num27_v23.mp3 (23편), num28_v1.mp3 ~ num28_v31.mp3 (31편), num29_v1.mp3 ~ num29_v40.mp3 (40편), num30_v1.mp3 ~ num30_v16.mp3 (16편), num31_v1.mp3 ~ num31_v54.mp3 (54편), num32_v1.mp3 ~ num32_v42.mp3 (42편), num33_v1.mp3 ~ num33_v56.mp3 (56편), num34_v1.mp3 ~ num34_v29.mp3 (29편), num35_v1.mp3 ~ num35_v34.mp3 (34편), num36_v1.mp3 ~ num36_v13.mp3 (13편), deut01_v1.mp3 ~ deut01_v46.mp3 (46편), deut02_v1.mp3 ~ deut02_v37.mp3 (37편), deut03_v1.mp3 ~ deut03_v29.mp3 (29편), deut04_v1.mp3 ~ deut04_v49.mp3 (49편), deut05_v1.mp3 ~ deut05_v33.mp3 (33편), deut06_v1.mp3 ~ deut06_v25.mp3 (25편), deut07_v1.mp3 ~ deut07_v26.mp3 (26편)
 ├── .nojekyll     ← GitHub Pages가 파일을 그대로 내보내도록 하는 빈 파일 (지우지 마세요)
 └── README.md     ← 이 안내문
 ```
 
-- 파일 이름 규칙: `num26_v(절 번호).jpg` / `.mp3`, `num27_v(절 번호).jpg` / `.mp3`, `num28_v(절 번호).jpg` / `.mp3`, `num29_v(절 번호).jpg` / `.mp3`, `num30_v(절 번호).jpg` / `.mp3`, `num31_v(절 번호).jpg` / `.mp3`, `num32_v(절 번호).jpg` / `.mp3`, `num33_v(절 번호).jpg` / `.mp3`, `num34_v(절 번호).jpg` / `.mp3`, `num35_v(절 번호).jpg` / `.mp3`, `num36_v(절 번호).jpg` / `.mp3`, `deut01_v(절 번호).jpg` / `.mp3`, `deut02_v(절 번호).jpg` / `.mp3`, `deut03_v(절 번호).jpg` / `.mp3`, `deut04_v(절 번호).jpg` / `.mp3`, `deut05_v(절 번호).jpg` / `.mp3`, `deut06_v(절 번호).jpg` / `.mp3`
-  예) `num26_v1.jpg` = 민수기 26장 1절 그림, `num27_v23.jpg` = 민수기 27장 23절 그림, `num28_v31.jpg` = 민수기 28장 31절 그림, `num29_v40.jpg` = 민수기 29장 40절 그림, `num30_v16.jpg` = 민수기 30장 16절 그림, `num31_v54.jpg` = 민수기 31장 54절 그림, `num32_v42.jpg` = 민수기 32장 42절 그림, `num33_v56.jpg` = 민수기 33장 56절 그림, `num34_v29.jpg` = 민수기 34장 29절 그림, `num35_v34.jpg` = 민수기 35장 34절 그림, `num36_v13.jpg` = 민수기 36장 13절 그림, `deut01_v46.jpg` = 신명기 1장 46절 그림, `deut02_v37.jpg` = 신명기 2장 37절 그림, `deut03_v29.jpg` = 신명기 3장 29절 그림, `deut04_v49.jpg` = 신명기 4장 49절 그림, `deut05_v33.jpg` = 신명기 5장 33절 그림, `deut06_v25.jpg` = 신명기 6장 25절 그림
-- 민수기 26장 65절 + 27장 23절 + 28장 31절 + 29장 40절 + 30장 16절 + 31장 54절 + 32장 42절 + 33장 56절 + 34장 29절 + 35장 34절 + 36장 13절 + 신명기 1장 46절 + 신명기 2장 37절 + 신명기 3장 29절 + 신명기 4장 49절 + 신명기 5장 33절 + 신명기 6장 25절 = **622절** × 4종(어른용 그림·낭독, 어린이용 그림·낭독) = **2,488개 파일**
+- 파일 이름 규칙: `num26_v(절 번호).jpg` / `.mp3`, `num27_v(절 번호).jpg` / `.mp3`, `num28_v(절 번호).jpg` / `.mp3`, `num29_v(절 번호).jpg` / `.mp3`, `num30_v(절 번호).jpg` / `.mp3`, `num31_v(절 번호).jpg` / `.mp3`, `num32_v(절 번호).jpg` / `.mp3`, `num33_v(절 번호).jpg` / `.mp3`, `num34_v(절 번호).jpg` / `.mp3`, `num35_v(절 번호).jpg` / `.mp3`, `num36_v(절 번호).jpg` / `.mp3`, `deut01_v(절 번호).jpg` / `.mp3`, `deut02_v(절 번호).jpg` / `.mp3`, `deut03_v(절 번호).jpg` / `.mp3`, `deut04_v(절 번호).jpg` / `.mp3`, `deut05_v(절 번호).jpg` / `.mp3`, `deut06_v(절 번호).jpg` / `.mp3`, `deut07_v(절 번호).jpg` / `.mp3`
+  예) `num26_v1.jpg` = 민수기 26장 1절 그림, `num27_v23.jpg` = 민수기 27장 23절 그림, `num28_v31.jpg` = 민수기 28장 31절 그림, `num29_v40.jpg` = 민수기 29장 40절 그림, `num30_v16.jpg` = 민수기 30장 16절 그림, `num31_v54.jpg` = 민수기 31장 54절 그림, `num32_v42.jpg` = 민수기 32장 42절 그림, `num33_v56.jpg` = 민수기 33장 56절 그림, `num34_v29.jpg` = 민수기 34장 29절 그림, `num35_v34.jpg` = 민수기 35장 34절 그림, `num36_v13.jpg` = 민수기 36장 13절 그림, `deut01_v46.jpg` = 신명기 1장 46절 그림, `deut02_v37.jpg` = 신명기 2장 37절 그림, `deut03_v29.jpg` = 신명기 3장 29절 그림, `deut04_v49.jpg` = 신명기 4장 49절 그림, `deut05_v33.jpg` = 신명기 5장 33절 그림, `deut06_v25.jpg` = 신명기 6장 25절 그림, `deut07_v26.jpg` = 신명기 7장 26절 그림
+- 민수기 26장 65절 + 27장 23절 + 28장 31절 + 29장 40절 + 30장 16절 + 31장 54절 + 32장 42절 + 33장 56절 + 34장 29절 + 35장 34절 + 36장 13절 + 신명기 1장 46절 + 신명기 2장 37절 + 신명기 3장 29절 + 신명기 4장 49절 + 신명기 5장 33절 + 신명기 6장 25절 + 신명기 7장 26절 = **648절** × 4종(어른용 그림·낭독, 어린이용 그림·낭독) = **2,592개 파일**
   - 26장: 어른용 그림 65장 · 낭독 65편, 어린이용 그림 65장 · 낭독 65편
   - 27장: 어른용 그림 23장 · 낭독 23편, 어린이용 그림 23장 · 낭독 23편
   - 28장: 어른용 그림 31장 · 낭독 31편, 어린이용 그림 31장 · 낭독 31편
@@ -41,10 +41,11 @@ bible-theater-numbers/
   - 신명기 4장: 어른용 그림 49장 · 낭독 49편, 어린이용 그림 49장 · 낭독 49편
   - 신명기 5장: 어른용 그림 33장 · 낭독 33편, 어린이용 그림 33장 · 낭독 33편
   - 신명기 6장: 어른용 그림 25장 · 낭독 25편, 어린이용 그림 25장 · 낭독 25편
+  - 신명기 7장: 어른용 그림 26장 · 낭독 26편, 어린이용 그림 26장 · 낭독 26편
 - 그림: 941×1672 JPEG (quality 72, optimize, progressive) · 낭독: MP3 64kbps 모노 24kHz
   - 어른용 낭독 `ko-KR-HyunsuMultilingualNeural` (-6%), 어린이용 `ko-KR-SunHiNeural` (-6%, +2Hz)
-- 전체 용량: 약 **363.2MB** (363,225,411바이트 — 그림 253.5MB + 낭독 109.7MB)
-  - 26장 약 37.8MB (그림 26.4MB + 낭독 11.3MB), 27장 약 13.5MB (그림 8.6MB + 낭독 5.0MB), 28장 약 17.1MB (그림 11.6MB + 낭독 5.5MB), 29장 약 22.8MB (그림 16.0MB + 낭독 6.8MB), 30장 약 10.4MB (그림 6.8MB + 낭독 3.6MB), 31장 약 30.5MB (그림 22.4MB + 낭독 8.1MB), 32장 약 25.1MB (그림 17.5MB + 낭독 7.6MB), 33장 약 28.6MB (그림 22.8MB + 낭독 5.8MB), 34장 약 15.9MB (그림 12.2MB + 낭독 3.7MB), 35장 약 20.9MB (그림 14.8MB + 낭독 6.1MB), 36장 약 8.1MB (그림 5.4MB + 낭독 2.7MB), 신명기 1장 약 27.2MB (그림 18.4MB + 낭독 8.8MB), 신명기 2장 약 22.4MB (그림 15.4MB + 낭독 7.0MB), 신명기 3장 약 18.4MB (그림 12.1MB + 낭독 6.3MB), 신명기 4장 약 30.2MB (그림 19.3MB + 낭독 10.9MB), 신명기 5장 약 19.3MB (그림 13.2MB + 낭독 6.0MB), 신명기 6장 약 15.0MB (그림 10.4MB + 낭독 4.6MB)
+- 전체 용량: 약 **379.9MB** (379,942,713바이트 — 그림 264.1MB + 낭독 115.9MB)
+  - 26장 약 37.8MB (그림 26.4MB + 낭독 11.3MB), 27장 약 13.5MB (그림 8.6MB + 낭독 5.0MB), 28장 약 17.1MB (그림 11.6MB + 낭독 5.5MB), 29장 약 22.8MB (그림 16.0MB + 낭독 6.8MB), 30장 약 10.4MB (그림 6.8MB + 낭독 3.6MB), 31장 약 30.5MB (그림 22.4MB + 낭독 8.1MB), 32장 약 25.1MB (그림 17.5MB + 낭독 7.6MB), 33장 약 28.6MB (그림 22.8MB + 낭독 5.8MB), 34장 약 15.9MB (그림 12.2MB + 낭독 3.7MB), 35장 약 20.9MB (그림 14.8MB + 낭독 6.1MB), 36장 약 8.1MB (그림 5.4MB + 낭독 2.7MB), 신명기 1장 약 27.2MB (그림 18.4MB + 낭독 8.8MB), 신명기 2장 약 22.4MB (그림 15.4MB + 낭독 7.0MB), 신명기 3장 약 18.4MB (그림 12.1MB + 낭독 6.3MB), 신명기 4장 약 30.2MB (그림 19.3MB + 낭독 10.9MB), 신명기 5장 약 19.3MB (그림 13.2MB + 낭독 6.0MB), 신명기 6장 약 15.0MB (그림 10.4MB + 낭독 4.6MB), 신명기 7장 약 16.7MB (그림 10.5MB + 낭독 6.2MB)
 
 ## 인터넷 주소
 
@@ -151,11 +152,17 @@ https://bmhee6005-oss.github.io/bible-theater-numbers/kids/images/deut06_v1.jpg
 https://bmhee6005-oss.github.io/bible-theater-numbers/kids/audio/deut06_v1.mp3
 https://bmhee6005-oss.github.io/bible-theater-numbers/adult/images/deut06_v25.jpg
 https://bmhee6005-oss.github.io/bible-theater-numbers/kids/audio/deut06_v25.mp3
+https://bmhee6005-oss.github.io/bible-theater-numbers/adult/images/deut07_v1.jpg
+https://bmhee6005-oss.github.io/bible-theater-numbers/adult/audio/deut07_v1.mp3
+https://bmhee6005-oss.github.io/bible-theater-numbers/kids/images/deut07_v1.jpg
+https://bmhee6005-oss.github.io/bible-theater-numbers/kids/audio/deut07_v1.mp3
+https://bmhee6005-oss.github.io/bible-theater-numbers/adult/images/deut07_v26.jpg
+https://bmhee6005-oss.github.io/bible-theater-numbers/kids/audio/deut07_v26.mp3
 ```
 
 앱(`bible-theater`)의 어른용·어린이용 `index.html` 은 `NUMBERS2_MEDIA` 상수로 이 저장소를 불러옵니다.
 민수기 26~36장은 이 저장소를 쓰며, 민수기 1~25장은 지금처럼 `NUMBERS_MEDIA`
 (`bible-theater-leviticus`)에서 불러옵니다.
-신명기 1~6장은 `DEUT_MEDIA` 상수로도 이 저장소(`bible-theater-numbers`)를 불러옵니다.
+신명기 1~7장은 `DEUT_MEDIA` 상수로도 이 저장소(`bible-theater-numbers`)를 불러옵니다.
 
 - 성경전서 개역한글판 · 재단법인 대한성서공회 (저작권 만료, 퍼블릭 도메인)
